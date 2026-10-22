@@ -2,7 +2,7 @@
 
 - 👔 I'm currently work as a support analyst.
 - 📚 I'm currently a systems analysis and development student.
-- 💻 I'm currently updating in HTML | CSS | Javascript.
+- 💻 I'm currently updating in HTML | CSS | Javascript | Python | SQL
 - 👨🏻‍💻 I'm looking for frontend opportunity.
 - 🧔🏻 Pronouns: he/him.
 ##
