@@ -1,4 +1,4 @@
-## Hi! I'm Jesser Ferreira, how are you bro?
+## Hi! I'm Jesser Ferreira, how are you?
 
 - 👔 I'm currently work as a support analyst.
 - 📚 I'm currently a systems analysis and development student.
